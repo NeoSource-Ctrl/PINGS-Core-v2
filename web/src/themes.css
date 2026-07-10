@@ -1,0 +1,294 @@
+/* ─── Theme Definitions ─────────────────────────────────────────────────── */
+/* All themes define the SAME set of CSS variables. */
+/* Components only reference variables, never hardcoded colors. */
+/*
+ * Each theme also overrides HeroUI's CSS variables so HeroUI components
+ * (Button, Spinner, Modal, etc.) adapt to the selected theme.
+ */
+
+/* ─── Claude Editorial (default) ───────────────────────────────────────── */
+[data-theme="claude"] {
+  /* Surfaces — warm cream editorial palette */
+  --bg-base:        #faf9f5;
+  --bg-surface:     #f5f0e8;
+  --bg-elevated:    #efe9de;
+  --bg-code:        #1f1e1b;
+
+  /* Borders — soft hairline */
+  --border:         #e6dfd8;
+  --border-subtle:  #ebe6df;
+
+  /* Accent — coral (the signature Anthropic voltage) */
+  --accent:         #cc785c;
+  --accent-dim:     #a9583e;
+  --accent-text:    #ffffff;
+
+  /* Text — warm dark ink */
+  --text-primary:   #141413;
+  --text-secondary: #3d3d3a;
+  --text-muted:     #6c6a64;
+  --text-code:      #a09d96;
+
+  /* Status */
+  --status-success:     #5db872;
+  --status-success-bg:  #eaf7ed;
+  --status-warning:     #d4a017;
+  --status-warning-bg:  #fcf3e0;
+  --status-error:       #c64545;
+  --status-error-bg:    #f9e8e8;
+  --status-info:        #5db8a6;
+  --status-info-bg:     #e8f4f1;
+
+  /* Chat bubbles */
+  --bubble-user:    #f5ede8;
+  --bubble-agent:   #efe9de;
+
+  /* Typography */
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Cormorant Garamond', 'Georgia', serif;
+}
+
+/* ─── Mistral AI (orange sunset) ──────────────────────────────────────── */
+[data-theme="mistral"] {
+  /* Surfaces — white canvas + cream elevated */
+  --bg-base:        #ffffff;
+  --bg-surface:     #fafafa;
+  --bg-elevated:    #fff8e0;
+  --bg-code:        #1c1c1e;
+
+  /* Borders — soft hairline */
+  --border:         #e5e5e5;
+  --border-subtle:  #ededed;
+
+  /* Accent — saturated orange (Mistral signature) */
+  --accent:         #fa520f;
+  --accent-dim:     #cc3a05;
+  --accent-text:    #ffffff;
+
+  /* Text — cool dark ink */
+  --text-primary:   #1f1f1f;
+  --text-secondary: #4a4a4a;
+  --text-muted:     #8a8a8a;
+  --text-code:      #a8a8a8;
+
+  /* Status */
+  --status-success:     #5db872;
+  --status-success-bg:  #eaf7ed;
+  --status-warning:     #d4a017;
+  --status-warning-bg:  #fcf3e0;
+  --status-error:       #c64545;
+  --status-error-bg:    #f9e8e8;
+  --status-info:        #5db8a6;
+  --status-info-bg:     #e8f4f1;
+
+  /* Chat bubbles */
+  --bubble-user:    #fff8e0;
+  --bubble-agent:   #fafafa;
+
+  /* Typography */
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'EB Garamond', 'Times New Roman', Georgia, serif;
+}
+
+/* ─── Cohere (editorial blue on white) ─────────────────────────────────── */
+[data-theme="cohere"] {
+  /* Surfaces — stark white canvas */
+  --bg-base:        #ffffff;
+  --bg-surface:     #eeece7;
+  --bg-elevated:    #ffffff;
+  --bg-code:        #17171c;
+
+  /* Borders */
+  --border:         #d9d9dd;
+  --border-subtle:  #f2f2f2;
+
+  /* Accent — action blue */
+  --accent:         #1863dc;
+  --accent-dim:     #4c6ee6;
+  --accent-text:    #ffffff;
+
+  /* Text — crisp dark ink */
+  --text-primary:   #212121;
+  --text-secondary: #75758a;
+  --text-muted:     #93939f;
+  --text-code:      #ffffff;
+
+  /* Status */
+  --status-success:     #5db872;
+  --status-success-bg:  #eaf7ed;
+  --status-warning:     #d4a017;
+  --status-warning-bg:  #fcf3e0;
+  --status-error:       #c64545;
+  --status-error-bg:    #f9e8e8;
+  --status-info:        #5db8a6;
+  --status-info-bg:     #e8f4f1;
+
+  /* Chat bubbles */
+  --bubble-user:    #eeece7;
+  --bubble-agent:   #ffffff;
+
+  /* Typography */
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+}
+
+/* ─── Replicate (cream + hot orange) ──────────────────────────────────── */
+[data-theme="replicate"] {
+  /* Surfaces — warm cream developer canvas */
+  --bg-base:        #f9f7f3;
+  --bg-surface:     #f3f0e8;
+  --bg-elevated:    #ffffff;
+  --bg-code:        #202020;
+
+  /* Borders */
+  --border:         rgba(32,32,32,0.12);
+  --border-subtle:  rgba(32,32,32,0.06);
+
+  /* Accent — hot orange (the Replicate stamp) */
+  --accent:         #ea2804;
+  --accent-dim:     #c01f00;
+  --accent-text:    #ffffff;
+
+  /* Text — warm dark ink */
+  --text-primary:   #202020;
+  --text-secondary: #3a3a3a;
+  --text-muted:     #646464;
+  --text-code:      #fcfcfc;
+
+  /* Status */
+  --status-success:     #2b9a66;
+  --status-success-bg:  #eaf7ed;
+  --status-warning:     #d4a017;
+  --status-warning-bg:  #fcf3e0;
+  --status-error:       #c64545;
+  --status-error-bg:    #f9e8e8;
+  --status-info:        #5db8a6;
+  --status-info-bg:     #e8f4f1;
+
+  /* Chat bubbles */
+  --bubble-user:    #f3f0e8;
+  --bubble-agent:   #ffffff;
+
+  /* Typography */
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Inter', sans-serif;
+}
+
+/* ─── OpenCode (terminal monospace) ──────────────────────────────────── */
+[data-theme="opencode"] {
+  /* Surfaces — warm cream blush canvas */
+  --bg-base:        #fdfcfc;
+  --bg-surface:     #f8f7f7;
+  --bg-elevated:    #f1eeee;
+  --bg-code:        #201d1d;
+
+  /* Borders */
+  --border:         rgba(15,0,0,0.12);
+  --border-subtle:  rgba(15,0,0,0.06);
+
+  /* Accent — near-black ink (monochrome brand) */
+  --accent:         #201d1d;
+  --accent-dim:     #0f0000;
+  --accent-text:    #fdfcfc;
+
+  /* Text — warm dark ink */
+  --text-primary:   #201d1d;
+  --text-secondary: #424245;
+  --text-muted:     #646262;
+  --text-code:      #fdfcfc;
+
+  /* Status */
+  --status-success:     #30d158;
+  --status-success-bg:  #eaf7ed;
+  --status-warning:     #ff9f0a;
+  --status-warning-bg:  #fcf3e0;
+  --status-error:       #ff3b30;
+  --status-error-bg:    #f9e8e8;
+  --status-info:        #007aff;
+  --status-info-bg:     #e8f4f1;
+
+  /* Chat bubbles */
+  --bubble-user:    #f8f7f7;
+  --bubble-agent:   #f1eeee;
+
+  /* Typography — everything is monospaced */
+  --font-ui: 'JetBrains Mono', 'IBM Plex Mono', 'ui-monospace', monospace;
+  --font-display: 'JetBrains Mono', 'IBM Plex Mono', 'ui-monospace', monospace;
+}
+
+/* ─── Voltagent (dark canvas + electric green) ──────────────────────────── */
+[data-theme="voltagent"] {
+  /* Surfaces — near-black canvas */
+  --bg-base:        #101010;
+  --bg-surface:     #161616;
+  --bg-elevated:    #1a1a1a;
+  --bg-code:        #1a1a1a;
+
+  /* Borders */
+  --border:         #3d3a39;
+  --border-subtle:  #2a2a2a;
+
+  /* Accent — electric green */
+  --accent:         #00d992;
+  --accent-dim:     #10b981;
+  --accent-text:    #101010;
+
+  /* Text — off-white on dark */
+  --text-primary:   #f2f2f2;
+  --text-secondary: #bdbdbd;
+  --text-muted:     #8b949e;
+  --text-code:      #f5f6f7;
+
+  /* Status — adapted for dark canvas */
+  --status-success:     #00d992;
+  --status-success-bg:  rgba(0,217,146,0.15);
+  --status-warning:     #ff9f0a;
+  --status-warning-bg:  rgba(255,159,10,0.15);
+  --status-error:       #ff453a;
+  --status-error-bg:    rgba(255,69,58,0.15);
+  --status-info:        #5e5ce6;
+  --status-info-bg:     rgba(94,92,230,0.15);
+
+  /* Chat bubbles */
+  --bubble-user:    #1a1a1a;
+  --bubble-agent:   #101010;
+
+  /* Typography */
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* voltagent uses slightly softer accent glow */
+  --accent-soft:    color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* ─── Root variables (fallback + global) ───────────────────────────────── */
+:root {
+  --accent-rgb: 204, 120, 92;
+  --accent-light: color-mix(in srgb, var(--accent) 70%, white);
+  --accent-dark: var(--accent);
+  --accent-glow: rgba(var(--accent-rgb), 0.35);
+  --border-glow: rgba(var(--accent-rgb), 0.25);
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ── HeroUI variable overrides (shared by all themes) ── */
+  --background:     var(--bg-base);
+  --foreground:     var(--text-primary);
+  --surface:        var(--bg-elevated);
+  --surface-foreground: var(--text-primary);
+  --muted:          var(--text-muted);
+  --default:        var(--bg-surface);
+  --default-foreground: var(--text-primary);
+  --accent-foreground: var(--accent-text);
+  --accent-soft:    color-mix(in srgb, var(--accent) 15%, transparent);
+  --accent-soft-foreground: var(--text-secondary);
+  --accent-hover:   color-mix(in srgb, var(--accent) 90%, var(--accent-text));
+  --field-background: var(--bg-elevated);
+  --field-foreground: var(--text-primary);
+  --field-placeholder: var(--text-muted);
+}
